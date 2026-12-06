@@ -1,6 +1,6 @@
 Hi, I'm Tich Bao Nguyen.
 
-I'm a dual-major, Computer Science and Statistics, student at the University of Sydney, with a background in Applied AI and Analytics from Singapore Polytechnic.
+I'm a dual-major, Computer Science and Statistics, student at the University of Sydney, with a background in Applied AI from Singapore.
 
 I'm interested in work that lies in the intersection of high performance computing computing, AI/ML and finance.
 
